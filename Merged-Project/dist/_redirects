@@ -1,0 +1,4 @@
+/api/proxy/design-mrp  https://wms-prod.technoboost.in/api/product-item/get-design-mrp-detail  200
+/api/proxy/product-detail  https://wms-prod.technoboost.in/api/product-item/get-design-mrp-detail  200
+/api/proxy/barcode-csv  https://docs.google.com/spreadsheets/d/e/2PACX-1vTSISPe7kCDrMdtQCYjwDWn9sIqN8HzSgCBZTm36UQfQC3JZ8SMWlW9mPfTqB6P8WjXUHK8EZWlzy-X/pub?output=csv  200
+/*  /index.html  200

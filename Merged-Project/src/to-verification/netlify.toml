@@ -1,0 +1,10 @@
+[[redirects]]
+  from = "/api/proxy/design-mrp"
+  to = "https://wms-prod.technoboost.in/api/product-item/get-design-mrp-detail"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
